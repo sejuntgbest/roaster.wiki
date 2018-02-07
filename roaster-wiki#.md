@@ -18,3 +18,7 @@ https://dhtmlx.com/docs/products/dhtmlxScheduler/?fromMenu
 
 ### oven 프로토타입 ###
 https://ovenapp.io/
+
+### ERD Modeling ###
+url : http://aquerytool.com:80/aquerymain/index/?rurl=80c29333-587a-4b34-bff6-0094c190c2be
+password : jp3305
